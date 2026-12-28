@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'">
+<title>Site en .exe</title>
+<style>
+body { margin:0; padding:16px 20px; background:#f0f0f0; color:#111; font:13px 'Segoe UI',sans-serif; }
+label { display:block; margin:14px 0 4px; }
+input,button { font:inherit; padding:5px 12px; border:1px solid #999; border-radius:2px; background:#fff; }
+input { width:100%; box-sizing:border-box; }
+button { background:#e4e4e4; cursor:pointer; }
+button:hover { background:#d6e8f8; border-color:#0067c0; }
+#folder { margin-left:8px; color:#555; word-break:break-all; }
+#go { margin-top:18px; min-width:120px; }
+#go:disabled { color:#888; cursor:wait; }
+pre { height:220px; overflow:auto; background:#fff; border:1px solid #999; padding:6px; white-space:pre-wrap; font:12px Consolas,monospace; }
+</style></head>
+<body>
+<label for="name">Nom de l’application</label><input id="name" value="MonApp" maxlength="40">
+<label>Dossier du site</label><button id="pick">Parcourir...</button><span id="folder">Aucun</span>
+<button id="go">Créer le .exe</button>
+<p id="status" role="status"></p>
+<pre id="log"></pre>
+<script src="ui.js"></script></body></html>
