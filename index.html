@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'">
+<title>Site en .exe</title>
+<style>
+body { margin:0; padding:24px; background:#06141f; color:#d8f6ff; font:15px Bahnschrift,'Segoe UI',sans-serif; }
+main { border:1px solid #27d3ff; padding:20px; clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px); background:#0a2030; }
+h1 { margin:0 0 16px; font-weight:600; }
+label { display:block; margin:14px 0 4px; }
+input,button { font:inherit; padding:10px; border:1px solid #27d3ff; background:#06141f; color:inherit; box-sizing:border-box; }
+input { width:100%; } button { cursor:pointer; } #go { width:100%; margin-top:18px; background:#27d3ff; color:#06141f; font-weight:700; }
+button:disabled { opacity:.5; cursor:wait; }
+pre { height:130px; overflow:auto; background:#030b11; padding:8px; white-space:pre-wrap; font-size:12px; }
+</style></head>
+<body><main>
+<h1>Ton site en .exe</h1>
+<label for="name">Nom de l’application</label><input id="name" value="MonApp">
+<label>Dossier du site (avec index.html)</label><button id="pick">Choisir le dossier</button> <span id="folder">Aucun</span>
+<label for="url">Ou adresse d’un site en ligne</label><input id="url" placeholder="https://monsite.com">
+<button id="go">Créer le .exe</button>
+<p id="status" role="status"></p>
+<pre id="log"></pre>
+</main><script src="ui.js"></script></body></html>
